@@ -1,16 +1,17 @@
-## Hi there 👋
+Hi, I’m Kalyani 👋  
+Computer Engineering student with a strong interest in software development and problem-solving.
 
-<!--
-**kalyanighodake57/kalyanighodake57** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+📌 Interests:
+- Software Development
+- Problem Solving & Logic Building
+- System Fundamentals
+- Learning by Building
 
-Here are some ideas to get you started:
+🌱 Currently learning:
+- Data Structures & Algorithms
+- Core Programming Concepts
+- Practical Software Development
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📫 Reach me at:
+- Email: kalyanighodake57@gmail.com
+- LinkedIn: https://www.linkedin.com/in/kalyani-ghodake-7a6bb8289/
